@@ -6,7 +6,7 @@ pcall(function()
 end)
 
 local text = string.format(
-    "{Name = %q, GameId = %d, PlaceId = %d, FrameworkUrl = \"\", Version = 1},",
+    "{Name = %q, GameId = %d, PlaceId = %d, FrameworkUrl = \"\", Version = 0},",
     name, game.GameId, game.PlaceId
 )
 
